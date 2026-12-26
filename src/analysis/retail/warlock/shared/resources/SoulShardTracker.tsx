@@ -13,9 +13,12 @@ class SoulShardTracker extends ResourceTracker {
   onCast(event: CastEvent) {
     const classResources = this.getResource(event);
     if (classResources) {
-      classResources.amount /= 10;
-      classResources.cost = classResources.cost ? classResources.cost / 10 : 0;
-      classResources.max /= 10;
+      // events are reused when the log is re-analyzed (e.g. time filters), so only convert once
+      if (classResources.max > this.maxResource) {
+        classResources.amount /= 10;
+        classResources.cost = classResources.cost ? classResources.cost / 10 : 0;
+        classResources.max /= 10;
+      }
       super.onCast(event);
     }
   }
