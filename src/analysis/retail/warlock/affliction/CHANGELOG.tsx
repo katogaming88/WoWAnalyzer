@@ -5,6 +5,8 @@ import SPELLS from 'common/SPELLS';
 import TALENTS from 'common/TALENTS/warlock';
 
 export default [
+  change(date(2026, 12, 26), "Replace the Soul Shard graph with a timeline showing time at max shards, wasted shards, and major cooldowns.", Katorri),
+  change(date(2026, 12, 26), "Fix Soul Shard counts being wrong after filtering a log by phase or time.", Katorri),
   change(date(2026, 11, 10), <>Replace uptime stats on the <SpellLink spell={SPELLS.SHARD_INSTABILITY_BUFF} /> timeline with procs, overcapped, and expired counts.</>, Katorri),
   change(date(2026, 11, 10), <>Switch <SpellLink spell={SPELLS.UNSTABLE_AFFLICTION} /> uptime bar to a stack timeline with average and max stacks.</>, Katorri),
   change(date(2026, 10, 28), <>Add <SpellLink spell={SPELLS.SHARD_INSTABILITY_BUFF} /> guide section and statistic tracking overcapped and expired procs.</>, Katorri),

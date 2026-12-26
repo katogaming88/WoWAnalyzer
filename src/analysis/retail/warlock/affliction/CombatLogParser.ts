@@ -14,7 +14,6 @@ import CooldownThroughputTracker from './modules/core/CooldownThroughputTracker'
 import Darkglare from './modules/analyzers/Darkglare';
 import SoulShardDetails from '../shared/resources/SoulShardDetails';
 import SoulShardTracker from '../shared/resources/SoulShardTracker';
-import SoulShardGraph from '../shared/resources/SoulShardGraph';
 import AbsoluteCorruption from './modules/analyzers/AbsoluteCorruption';
 import Agony from './modules/analyzers/Agony';
 import Corruption from './modules/analyzers/Corruption';
@@ -58,7 +57,6 @@ class CombatLogParser extends CoreCombatLogParser {
     // Resources
     soulShardTracker: SoulShardTracker,
     soulShardDetails: SoulShardDetails,
-    soulshardGraph: SoulShardGraph,
 
     // Talents
     absoluteCorruption: AbsoluteCorruption,

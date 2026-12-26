@@ -5,6 +5,8 @@ import { Katorri } from 'CONTRIBUTORS';
 import SpellLink from 'interface/SpellLink';
 
 export default [
+  change(date(2026, 12, 26), "Replace the Soul Shard graph with a timeline showing time at max shards, wasted shards, and major cooldowns.", Katorri),
+  change(date(2026, 12, 26), "Fix Soul Shard counts being wrong after filtering a log by phase or time.", Katorri),
   change(date(2026, 8, 18), "Update compatibility for 12.1", Katorri),
   change(date(2026, 4, 23), "Update spec Compatibility for 12.0.5", Katorri),
   change(date(2026, 4, 3), "Overhaul Demonic Tyrant guide with weighted scoring, add Diabolist support, and improved resource/cooldown tracking in Tyrant windows.", Katorri),

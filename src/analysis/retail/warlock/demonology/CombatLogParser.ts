@@ -28,7 +28,6 @@ import DiabolicRitual from './modules/talents/DiabolicRitual';
 import DiabolicRitualEmpowers from './modules/talents/DiabolicRitualEmpowers';
 import SoulShardDetails from '../shared/resources/SoulShardDetails';
 import SoulShardTracker from '../shared/resources/SoulShardTracker';
-import SoulShardGraph from '../shared/resources/SoulShardGraph';
 import { UnendingResolve, DarkPact, DemonicCircle, DemonicHealthstone } from '../shared';
 import Guide from './Guide';
 
@@ -45,7 +44,6 @@ class CombatLogParser extends CoreCombatLogParser {
     // Core
     soulShardTracker: SoulShardTracker,
     soulShardDetails: SoulShardDetails,
-    soulShardGraph: SoulShardGraph,
 
     // Pets
     demoPets: DemoPets,
